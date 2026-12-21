@@ -1,0 +1,19 @@
+name: youtube-transcript-cloud-migrator
+image: mcp/youtube-transcript-cloud-migrator
+type: server
+meta:
+  category: devops
+  tags:
+    - youtube
+    - transcript
+    - captions
+    - scraper
+    - diagnostics
+about:
+  title: YouTube Transcript Cloud Migrator
+  description: Offline-first MCP server diagnosing youtube-transcript-api IpBlocked/RequestBlocked/429 errors on AWS, GCP, Vercel, and Docker, generating 1-line migration code and comparing proxy vs pay-as-you-go USD TCO.
+  icon: https://avatars.githubusercontent.com/u/369882581?v=4
+source:
+  project: https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator
+  branch: main
+  commit: 5f96a0f84a34ecc96d6022b99d80716f76830ed8
